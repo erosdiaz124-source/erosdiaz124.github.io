@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            padding: 1rem;
+            text-align: center;
+        }
+        nav {
+            background-color: #444;
+            padding: 0.5rem;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            margin: 0 0.5rem;
+        }
+        nav a:hover {
+            background-color: #555;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 1rem;
+        }
+        section {
+            background-color: white;
+            margin: 1rem 0;
+            padding: 1rem;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 0 auto;
+        }
+        .button {
+            display: inline-block;
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            text-align: center;
+            text-decoration: none;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+        .button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Mi Página Web de Ejemplo</h1>
+        <p>Una página básica creada como demostración</p>
+    </header>
+    
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#acerca">Acerca de</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+    
+    <div class="container">
+        <section id="inicio">
+            <h2>Bienvenido a mi página</h2>
+            <p>Esta es una página web de ejemplo creada con HTML5 y CSS3. Contiene elementos básicos como encabezados, párrafos, imágenes y enlaces de navegación.</p>
+            <img src="https://picsum.photos/seed/ejemplo/800/400.jpg" alt="Imagen de ejemplo">
+            <p>El diseño es responsivo y se adapta a diferentes tamaños de pantalla.</p>
+            <a href="#servicios" class="button">Conocer más</a>
+        </section>
+        
+        <section id="acerca">
+            <h2>Acerca de esta página</h2>
+            <p>Esta página fue creada como un ejemplo básico de cómo estructurar una página web utilizando HTML semántico y CSS para el diseño.</p>
+            <p>El código es limpio, fácil de entender y puede servir como punto de partida para proyectos más complejos.</p>
+        </section>
+        
+        <section id="servicios">
+            <h2>Servicios</h2>
+            <ul>
+                <li>Diseño web responsivo</li>
+                <li>Desarrollo frontend</li>
+                <li>Optimización de rendimiento</li>
+                <li>Accesibilidad web</li>
+            </ul>
+            <p>Estos son solo algunos ejemplos de servicios que podrían ofrecerse a través de esta página.</p>
+        </section>
+        
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Puedes contactarnos a través de:</p>
+            <ul>
+                <li>Correo electrónico: ejemplo@dominio.com</li>
+                <li>Teléfono: +34 900 123 456</li>
+                <li>Dirección: Calle Ejemplo 123, Ciudad</li>
+            </ul>
+        </section>
+    </div>
+    
+    <footer>
+        <p>&copy; 2026 Mi Página Web. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html>
